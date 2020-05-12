@@ -1,6 +1,6 @@
 ### Calculation
 
-As usual, I ran the calculation use nucnet-tools-code. I first went to single_zone directory and set WN_USER by typing **export WN_USER=1**, and compiling by the command **./project_make**.Then run the calculation by **./single_zone-network @chunk.rsp**. These files can be find [here](https://github.com/mengkel/Chunk/tree/master/calculation).By adjusting the .rsp file, I can set different parameters. I ran four similar calculations--no-thermo-no-sdot; no-thermo-with-sdot; with-thermo-no-sdot; with-thermo-with-sdot. 
+As usual, I ran the calculation use nucnet-tools-code. I first went to single_zone directory and set WN_USER by typing **export WN_USER=1**, and compiling by the command **./project_make**. Then run the calculation by **./single_zone_network @chunk.rsp**. These files can be find [here](https://github.com/mengkel/Chunk/tree/master/calculation). By adjusting the .rsp file, I can set different parameters. I ran four similar calculations--no-thermo-no-sdot; no-thermo-with-sdot; with-thermo-no-sdot; with-thermo-with-sdot. 
 
 ### Model Background
 
@@ -32,7 +32,8 @@ From the figure above, we could see the entropy change of different kinds of par
 
 <center class="half">
   <img src="https://github.com/mengkel/Chunk/blob/master/results/logT-logrho.png" width="450"/>
-</center>  
+</center> 
+ 
 I need a little more time to understand this figure.
 
 
